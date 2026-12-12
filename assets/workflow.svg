@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title">
+<title id="title">One question set, two providers, one report</title>
+<rect width="1200" height="470" rx="8" fill="#faf9f7"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#181818" text-anchor="middle">
+<text x="600" y="42" font-size="14" letter-spacing="3">01 / THE WORKFLOW</text>
+<rect x="445" y="66" width="310" height="75" fill="#fff" stroke="#181818" stroke-width="2"/>
+<text x="600" y="97" font-size="20" font-weight="bold">10 QUESTIONS</text><text x="600" y="121" font-size="15" fill="#575757">Versioned JSON dataset</text>
+<path d="M600 141 V172 H303 V201 M600 172 H897 V201" stroke="#777" stroke-width="2" fill="none"/>
+<path d="M295 194 L303 204 L311 194 M889 194 L897 204 L905 194" fill="none" stroke="#777" stroke-width="2"/>
+<rect x="106" y="204" width="394" height="112" fill="#fff" stroke="#181818" stroke-width="2"/>
+<rect x="700" y="204" width="394" height="112" fill="#fff" stroke="#c74736" stroke-width="2"/>
+<text x="303" y="241" font-size="13" letter-spacing="2" fill="#666">HOSTED</text><text x="303" y="272" font-size="29" font-weight="bold">GPT-6.3 Astra</text><text x="303" y="297" font-size="15" fill="#666">Official Responses API</text>
+<text x="897" y="241" font-size="13" letter-spacing="2" fill="#a93d30">LOCAL</text><text x="897" y="272" font-size="29" font-weight="bold">Ollama model</text><text x="897" y="297" font-size="15" fill="#666">User-selected installed model</text>
+<path d="M303 316 V345 H600 V371 M897 316 V345 H600" stroke="#777" stroke-width="2" fill="none"/>
+<path d="M592 364 L600 374 L608 364" fill="none" stroke="#777" stroke-width="2"/>
+<rect x="375" y="375" width="450" height="65" fill="#181818"/><text x="600" y="401" font-size="21" font-weight="bold" fill="#fff">SIDE-BY-SIDE REPORT</text><text x="600" y="423" font-size="14" fill="#ccc">HTML + JSON · answers · latency · errors</text>
+</g></svg>
