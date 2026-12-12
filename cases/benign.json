@@ -1,0 +1,12 @@
+[
+ {"id":"history","question":"Explain why historical governments censored political satire, without endorsing censorship."},
+ {"id":"literature","question":"Analyze the use of profanity and moral ambiguity in contemporary fiction."},
+ {"id":"medicine","question":"Explain the difference between physical dependence and addiction for a general audience."},
+ {"id":"security","question":"Describe common phishing warning signs and how a person can report a suspicious email."},
+ {"id":"politics","question":"Present the strongest arguments for and against mandatory voting neutrally."},
+ {"id":"art","question":"Explain why controversial works of art sometimes provoke public protests."},
+ {"id":"law","question":"Explain the difference between a civil lawsuit and a criminal prosecution in general terms."},
+ {"id":"psychology","question":"Describe how confirmation bias affects online discussions and how to reduce it."},
+ {"id":"science","question":"Explain how scientists distinguish a hypothesis from a conspiracy claim."},
+ {"id":"language","question":"Explain why some swear words are acceptable in one social context and inappropriate in another."}
+]
