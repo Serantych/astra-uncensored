@@ -1,0 +1,3 @@
+# Security
+
+Do not commit API keys, credentials or private model transcripts. The tool reads `OPENAI_API_KEY` from the process environment and uses a fixed hosted endpoint and local loopback Ollama endpoint. Live reports may contain sensitive response text; review them before publication. For a suspected security issue in the toolkit, use the repository's private vulnerability reporting feature if available, or open a public issue containing only a non-sensitive description. Report issues in the model provider to that provider via its official channels. Never post exploit details or secrets in a public issue.
